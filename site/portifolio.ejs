@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kemily Pontes | Portfólio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), 
+                  url(f22dda199ab6babe1d750dcf65a19956.jpg) center/cover;
+    }
+    .card-hover {
+      transition: all 0.4s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-15px) scale(1.03);
+      box-shadow: 0 30px 60px -15px rgba(168, 85, 247, 0.4);
+    }
+    .cute-btn {
+      transition: all 0.3s ease;
+    }
+    .cute-btn:hover {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-gray-950/95 backdrop-blur-md z-50 border-b border-purple-500/30">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-3xl font-bold text-purple-400"> Portifólio Kemily </h1>
+      <div class="flex gap-8 text-sm font-medium">
+        <a href="#sobre" class="hover:text-purple-400 transition">Sobre</a>
+        <a href="#certificados" class="hover:text-purple-400 transition">Certificados</a>
+        <a href="#contato" class="hover:text-purple-400 transition">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="hero-bg min-h-screen flex items-center">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-bold mb-4">Oii, eu sou a Kemily </h2>
+      <p class="text-3xl text-purple-300 mb-6">Futuro Enfermeira</p>
+      <p class="max-w-xl mx-auto text-lg text-gray-300 mb-10">
+        Combino cuidados com as pessoas e criatividade digital. 
+        Estou estudando programação por enquanto, mas me preparo para cursar Enfermagem.
+      </p>
+      <div class="flex gap-5 justify-center">
+        <a href="#certificados" class="cute-btn px-8 py-4 bg-purple-600 hover:bg-purple-700 rounded-2xl font-medium flex items-center gap-2">
+          <i class="fas fa-certificate"></i> Meus Certificados
+        </a>
+        <a href="#contato" class="cute-btn px-8 py-4 border-2 border-purple-400 hover:bg-purple-500/10 rounded-2xl font-medium">
+          Vamos conversar?
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-24 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center text-purple-400">Sobre Mim</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <!-- Imagem Enfermagem (Moodboard) -->
+          <img src="Lavender Nurse Lifestyle Aesthetic 🩺 💜.jpeg" 
+               alt="Kemily Pontes - Enfermagem Lavanda" 
+               class="rounded-3xl shadow-2xl w-full object-cover">
+        </div>
+        <div class="space-y-6">
+          <p class="text-lg">Oii, Sou Kemily Pontes, de Ponta Grossa e atualmente estou morando em Ponta Grossa mesmo. Sonho em me tornar enfermeira e uso a programação para ter um curso digno e ter outra possibilidade de faculdade.</p>
+          <p class="text-lg">Gosto de fazer muitas coisas: escutar músicas, fazer esportes, assistir filmes e séries. Adoro aprender coisas novas, sempre estou aprendendo. Meu sonho é fazer faculdade de Enfermagem na Alemanha.</p>
+          
+          <div class="pt-6 grid grid-cols-2 gap-6">
+            <div>
+              <span class="text-purple-400 text-sm">Cidade</span>
+              <p class="font-medium">Ponta Grossa, PR</p>
+            </div>
+            <div>
+              <span class="text-purple-400 text-sm">Objetivo</span>
+              <p class="font-medium">Enfermagem</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificados -->
+  <section id="certificados" class="py-24 bg-gray-950">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-4xl font-bold mb-12 text-center text-purple-400">Meus Certificados</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Agrinho: crie seu projeto e se destaque</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Arquitetura de computadores - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Autômatos: simulando Robô em Marte</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">C: conhecendo a Linguagem das Linguagens - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Começando em Programação - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Criptografia: Cifra de César em JavaScript</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Decomposição: quiz sobre reciclagem</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Git e GitHub - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Introdução à computação</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">JavaScript: Programação Orientada a Objetos - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Lógica de programação (vários cursos) - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Praticando Python - Alura</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Scratch (vários cursos)</div>
+        <div class="bg-gray-900 p-6 rounded-3xl card-hover">Projetos com programação</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-24 bg-gray-900">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-bold mb-8">Vamos conversar? </h2>
+      <p class="text-xl text-gray-400 mb-10">Estou aberta a conversas, colaborações e oportunidades!</p>
+      
+      <div class="flex flex-col items-center gap-6 text-lg">
+        <a href="mailto:kemillyelizapontes@gmail.com" class="flex items-center gap-3 hover:text-purple-400 transition">
+          <i class="fas fa-envelope"></i> kemillyelizapontes@gmail.com
+        </a>
+        <a href="mailto:pontes.kemily@escola.pr.gov.br" class="flex items-center gap-3 hover:text-purple-400 transition">
+          <i class="fas fa-envelope"></i> pontes.kemily@escola.pr.gov.br
+        </a>
+        <a href="https://instagram.com/k_pontees" target="_blank" class="flex items-center gap-3 hover:text-purple-400 transition">
+          <i class="fab fa-instagram"></i> @k_pontees
+        </a>
+        <a href="https://wa.me/5541SEUNUMERO" target="_blank" class="flex items-center gap-3 hover:text-purple-400 transition">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-8 text-center text-sm text-gray-500">
+    <p>© 2026 Kemily Pontes • com amor anônima</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
